@@ -1,1 +1,1 @@
-你好，我是谭开文，在桂林电子科技大学读研。
+Hello, my name is Kaiwen Tan, and I'm currently studying Software Engineering at GUET.
